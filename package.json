@@ -16,6 +16,6 @@
   "author": "Marcus Vinicius",
   "license": "MIT",
   "devDependencies": {
-    "@ui5/cli": "^3.7.2"
+    "@ui5/cli": "^4.0.35"
   }
 }
